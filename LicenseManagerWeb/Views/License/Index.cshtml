@@ -1,0 +1,238 @@
+﻿@model LicenseManagerWeb.ViewModels.LicenseIndexVM
+
+@{
+    ViewData["Title"] = "Quản lý License";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="~/css/license.css" rel="stylesheet" /> 
+<link href="~/css/site.css" rel="stylesheet" />
+
+<div class="container-fluid py-3">
+
+    <!-- 🔔 Thông báo -->
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            @TempData["Success"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <!-- 🧮 Thống kê -->
+    <div class="card mb-4 shadow-sm">
+        <div class="card-header d-flex justify-content-between align-items-center">
+            <strong>Thống Kê Tổng Quan</strong>
+
+            <div class="d-flex gap-2">
+                <select id="filterProduct" class="form-select form-select-sm w-auto">
+                    <option value="">Tất cả Extension</option>
+                    @foreach (var p in Model.Products)
+                    {
+                        <option value="@p.Id">@p.ProductName</option>
+                    }
+                </select>
+
+                <select id="filterPeriod" class="form-select form-select-sm w-auto">
+                    <option value="all">Tất cả</option>
+                    <option value="day">Hôm nay</option>
+                    <option value="month">Tháng này</option>
+                    <option value="year">Năm nay</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="card-body">
+            <div class="row text-center gx-2 gy-3">
+                <div class="col-6 col-md-2">
+                    <h3 class="mb-0">@Model.Stats.TotalLicenses</h3>
+                    <small class="text-muted">Tổng License</small>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h3 class="mb-0">@Model.Stats.ManualLicenses</h3>
+                    <small class="text-muted">Thủ công</small>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h3 class="mb-0 text-primary">@String.Format("{0:N0} ₫", Model.Stats.ManualRevenueVnd)</h3>
+                    <small class="text-muted">Doanh thu thủ công</small>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h3 class="mb-0">@Model.Stats.OrderLicenses</h3>
+                    <small class="text-muted">Từ đơn hàng</small>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h3 class="mb-0 text-success">@String.Format("{0:N0} ₫", Model.Stats.RevenueVnd)</h3>
+                    <small class="text-muted">Tổng doanh thu</small>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h3 class="mb-0 text-warning">@Model.Stats.PendingOrders</h3>
+                    <small class="text-muted">Đơn hàng chờ</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 🧩 Form tạo license với preload từ Order -->
+    <div class="card mb-4 shadow-sm">
+        <div class="card-header"><strong>Tạo License Key Mới</strong></div>
+        <div class="card-body">
+            <form asp-action="Create" method="post" class="row g-3">
+                @Html.AntiForgeryToken()
+                <div class="col-md-6">
+                    <label class="form-label">Chọn Extension</label>
+                    <select class="form-select" name="ProductId" required>
+                        <option value="">-- Chọn sản phẩm --</option>
+                        @foreach (var p in Model.Products)
+                        {
+                            <option value="@p.Id" @@(Model.PreloadProductId == p.Id ? "selected" : "")>
+                                @p.ProductName (@p.ProductCode)
+                            </option>
+                        }
+                    </select>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">License Key</label>
+                    <div class="input-group">
+                        <input id="licenseKeyInput" name="LicenseKey" class="form-control" placeholder="Tự động hoặc nhập tay" />
+                        <button id="btnGenKey" type="button" class="btn btn-outline-secondary">Tạo</button>
+                        <button id="btnCopyKey" type="button" class="btn btn-outline-primary">Sao chép</button>
+                    </div>
+                </div>
+
+                <div class="col-md-8">
+                    <label class="form-label">Hardware ID</label>
+                    <input name="HardwareId" class="form-control" placeholder="Nhập Hardware ID của khách hàng..."
+                           value="@Model.PreloadHardwareId" />
+                </div>
+
+                <div class="col-md-4 d-flex align-items-end">
+                    <button type="submit" class="btn btn-primary w-100 btn-lg">Tạo License Key</button>
+                </div>
+
+                <!-- Thông tin khách hàng preload -->
+                <input type="hidden" name="CustomerName" value="@Model.PreloadCustomerName" />
+                <input type="hidden" name="Email" value="@Model.PreloadEmail" />
+                <input type="hidden" name="Phone" value="@Model.PreloadPhone" />
+            </form>
+        </div>
+    </div>
+
+    <!-- 📜 Danh sách license -->
+    <div class="card shadow-sm">
+        <div class="card-header d-flex justify-content-between align-items-center">
+            <strong>Danh sách License đã tạo</strong>
+            <input type="text" id="searchInput" class="form-control form-control-sm w-auto" placeholder="Tìm theo Hardware ID, Email, SĐT..." value="@Model.Search" />
+        </div>
+
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover mb-0 align-middle">
+                    <thead class="table-light">
+                        <tr>
+                            <th>#</th>
+                            <th>Mã ĐH</th>
+                            <th>Số tiền</th>
+                            <th>License Key</th>
+                            <th>Hardware ID</th>
+                            <th>Sản phẩm</th>
+                            <th>Khách hàng</th>
+                            <th>Email</th>
+                            <th>SDT</th>
+                            <th>Ngày tạo</th>
+                            <th>Mail</th>
+                            <th>Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody id="licenseTableBody">
+                        @if (Model.Licenses != null && Model.Licenses.Any())
+                        {
+                            var idx = (Model.Page - 1) * Model.PageSize;
+                            foreach (var item in Model.Licenses)
+                            {
+                                idx++;
+                                <tr data-id="@item.Id"
+                                    data-license-key="@item.LicenseKey"
+                                    data-hardware-id="@item.HardwareId"
+                                    data-product-code="@item.ProductCode"
+                                    data-customer-name="@item.CustomerName"
+                                    data-email="@item.Email"
+                                    data-phone="@item.Phone">
+                                    <td>@idx</td>
+                                    <td>@(item.OrderCode ?? "N/A")</td>
+                                    <td>@String.Format("{0:N0} ₫", item.PriceVnd)</td>
+                                    <td>@item.LicenseKey</td>
+                                    <td>@item.HardwareId</td>
+                                    <td>@item.ProductCode</td>
+                                    <td>@item.CustomerName</td>
+                                    <td>@item.Email</td>
+                                    <td>@item.Phone</td>
+                                    <td>@item.CreatedAt.ToLocalTime().ToString("dd/MM/yyyy HH:mm")</td>
+                                    <td><span class="badge @(item.SendMailStatus == "sent" ? "bg-success" : "bg-secondary")">@item.SendMailStatus</span></td>
+                                    <td>
+                                        <div class="btn-group">
+                                            <button type="button"
+                                                    class="btn btn-sm btn-outline-warning btn-open-edit"
+                                                    data-id="@item.Id">
+                                                <i class="bi bi-pencil"></i>
+                                            </button>
+                                            <button class="btn btn-sm btn-outline-primary me-1" onclick="sendMail(@item.Id)">
+                                                <i class="bi bi-envelope"></i>
+                                            </button>
+                                            <form asp-action="Delete" method="post" onsubmit="return confirm('Xóa license này?')" style="display:inline;">
+                                                @Html.AntiForgeryToken()
+                                                <input type="hidden" name="id" value="@item.Id" />
+                                                <button type="submit" class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></button>
+                                            </form>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr><td colspan="12" class="text-center py-4">Không có dữ liệu</td></tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        @if (Model.TotalPages > 1)
+        {
+            <div class="card-footer bg-light border-top text-center py-3">
+                <nav>
+                    <ul class="pagination justify-content-center mb-0">
+                        @for (int i = 1; i <= Model.TotalPages; i++)
+                        {
+                            <li class="page-item @(i == Model.Page ? "active" : "")">
+                                <a class="page-link shadow-sm mx-1" href="@Url.Action("Index", new { page = i, search = Model.Search })">@i</a>
+                            </li>
+                        }
+                    </ul>
+                </nav>
+            </div>
+        }
+    </div>
+</div>
+
+<div id="editModalOverlay" class="edit-overlay" style="display:none;">
+    <div class="edit-modal-container">
+        <div class="edit-modal-header d-flex justify-content-between align-items-center">
+            <h5 class="mb-0">Chỉnh sửa License</h5>
+            <button type="button" class="btn-close" aria-label="Close" onclick="closeEdit()"></button>
+        </div>
+        <div class="edit-modal-body p-3" id="editModalBody">
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/license.js"></script>
+}

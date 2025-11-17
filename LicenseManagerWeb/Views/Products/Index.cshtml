@@ -1,0 +1,195 @@
+﻿@inject Microsoft.AspNetCore.Antiforgery.IAntiforgery Antiforgery
+
+@{
+    ViewData["Title"] = "Quản lý sản phẩm";
+    var token = Antiforgery.GetAndStoreTokens(Context).RequestToken;
+    // Biến xác định user có phải admin không (xuất ra true/false cho JS)
+    var isAdminFlag = User.IsInRole("admin").ToString().ToLower(); // "true" hoặc "false"
+}
+
+<style>
+    /* ✅ Ảnh hiển thị đẹp, sắc nét, đồng bộ */
+    .product-img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 14px;
+        background-color: #f8f9fa;
+        transition: all 0.25s ease-in-out;
+    }
+
+    .product-img:hover {
+        transform: scale(1.03);
+        box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    }
+
+    .card {
+        transition: box-shadow .2s;
+        border-radius: 20px !important;
+    }
+
+    .card:hover {
+        box-shadow: 0 6px 22px rgba(0,0,0,0.12);
+    }
+</style>
+
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="fw-bold">
+            <i class="bi bi-box-seam"></i> Quản lý sản phẩm
+        </h2>
+
+        @* Chỉ show nút Thêm nếu là admin *@
+        @if (User.IsInRole("admin"))
+        {
+            <a href="@Url.Action("Create")" class="btn btn-primary">
+                <i class="bi bi-plus-circle"></i> Thêm sản phẩm
+            </a>
+        }
+    </div>
+
+    <!-- 🔍 Thanh tìm kiếm -->
+    <div class="row g-2 mb-4">
+        <div class="col-md-4">
+            <input id="searchBox" type="text" class="form-control" placeholder="Tìm theo tên, tác giả, mô tả..." />
+        </div>
+        <div class="col-md-3">
+            <select id="statusFilter" class="form-select">
+                <option value="all">Tất cả trạng thái</option>
+                <option value="active">Hoạt động</option>
+                <option value="inactive">Ẩn</option>
+            </select>
+        </div>
+        <div class="col-md-3">
+            <select id="typeFilter" class="form-select">
+                <option value="">Tất cả loại</option>
+                <option value="free">Miễn phí</option>
+                <option value="paid">Trả phí</option>
+            </select>
+        </div>
+        <div class="col-md-2 d-grid">
+            <button id="btnSearch" class="btn btn-outline-primary">
+                <i class="bi bi-search"></i> Tìm
+            </button>
+        </div>
+    </div>
+
+    <!-- Grid -->
+    <div id="productGrid" class="row g-4"></div>
+</div>
+
+@section Scripts {
+    <script>
+        // Biến xác định admin (được render từ server)
+        var isAdmin = @Html.Raw(isAdminFlag); // true / false
+        var antiForgeryToken = '@token'; // chuỗi token (được render an toàn)
+
+        $(document).ready(function () {
+            loadProducts();
+
+            $("#btnSearch, #statusFilter, #typeFilter").on("click change", function () {
+                loadProducts();
+            });
+
+            $("#searchBox").on("input", function () {
+                clearTimeout(window.searchTimeout);
+                window.searchTimeout = setTimeout(loadProducts, 400);
+            });
+        });
+
+        function buildAdminControls(product) {
+            if (!isAdmin) return "";
+
+            // Form xóa kèm token: token đã render phía server
+            var deleteForm = `
+                <form method="post" action="/Products/Delete/${product.id}"
+                      onsubmit="return confirm('Xóa sản phẩm này?');"
+                      style="display:inline;">
+                    <input name="__RequestVerificationToken" type="hidden" value="${antiForgeryToken}" />
+                    <button type="submit" class="btn btn-sm btn-outline-danger">
+                        <i class="bi bi-trash"></i>
+                    </button>
+                </form>
+            `;
+
+            var editBtn = `
+                <a href="/Products/Edit/${product.id}" class="btn btn-sm btn-outline-warning">
+                    <i class="bi bi-pencil"></i>
+                </a>
+            `;
+
+            return editBtn + deleteForm;
+        }
+
+        function loadProducts() {
+            const search = $("#searchBox").val();
+            const status = $("#statusFilter").val();
+            const type = $("#typeFilter").val();
+
+            $.getJSON("/Products/GetProducts", { search, status, type }, function (data) {
+                const container = $("#productGrid");
+                container.empty();
+
+                if (!data || data.length === 0) {
+                    container.html('<div class="text-center text-muted py-5">Không tìm thấy sản phẩm nào.</div>');
+                    return;
+                }
+
+                data.forEach(p => {
+                    const img = p.imageUrl || "https://via.placeholder.com/300x200?text=No+Image";
+
+                    const statusBadge = p.status === "active"
+                        ? '<span class="badge bg-success">Hoạt động</span>'
+                        : '<span class="badge bg-secondary">Ẩn</span>';
+
+                    const typeBadge = p.isFree
+                        ? '<span class="badge bg-info text-dark">Miễn phí</span>'
+                        : '<span class="badge bg-warning text-dark">Trả phí</span>';
+
+                    // Chèn admin controls nếu user là admin
+                    const adminControls = buildAdminControls(p);
+
+                    const card = `
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card h-100 shadow-sm border-0">
+
+                                <img src="${img}"
+                                     loading="lazy"
+                                     class="product-img"
+                                     alt="Product image">
+
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title text-primary fw-semibold">${p.productName}</h5>
+                                    <p class="text-muted small flex-grow-1">${p.shortDescription ?? ""}</p>
+
+                                    <div class="mt-2">
+                                        <div><i class="bi bi-person"></i> <strong>${p.author ?? "Không rõ"}</strong></div>
+                                        <div><i class="bi bi-code-slash"></i> ${p.latestVersion ?? "v1.0"}</div>
+                                        <div><i class="bi bi-calendar"></i> ${p.firstReleaseDate ?? "—"}</div>
+                                    </div>
+
+                                    <div class="mt-3 d-flex justify-content-between align-items-center">
+                                        <div>
+                                            ${statusBadge} ${typeBadge}
+                                        </div>
+
+                                        <div class="d-flex gap-1">
+                                            ${adminControls}
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card-footer bg-light small text-muted">
+                                    <i class="bi bi-clock"></i>
+                                    Cập nhật: ${p.lastUpdateTime ? new Date(p.lastUpdateTime).toLocaleDateString('vi-VN') : "—"}
+                                </div>
+                            </div>
+                        </div>
+                    `;
+
+                    container.append(card);
+                });
+            });
+        }
+    </script>
+}

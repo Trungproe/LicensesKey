@@ -1,0 +1,87 @@
+﻿html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+}
+
+/* --- Sidebar overrides --- */
+.nav-pills .nav-link {
+    border-radius: 10px;
+    font-weight: 500;
+    color: #374151;
+    padding: 0.55rem 0.9rem;
+    display: flex;
+    align-items: center;
+    transition: all 0.2s ease-in-out;
+    background-color: transparent;
+}
+
+    .nav-pills .nav-link i {
+        font-size: 18px;
+        margin-right: 8px;
+        transition: transform 0.2s ease;
+    }
+
+    /* Hover effect */
+    .nav-pills .nav-link:hover:not(.active) {
+        background-color: rgba(99, 102, 241, 0.08);
+        color: #4f46e5;
+        transform: translateY(-1px);
+    }
+
+    /* Active effect */
+    .nav-pills .nav-link.active {
+        background: linear-gradient(135deg, #4f46e5 0%, #5b21b6 100%);
+        color: #ffffff !important;
+        box-shadow: 0 6px 16px rgba(79, 70, 229, 0.3);
+        font-weight: 600;
+        transform: translateY(-1px);
+    }
+
+        .nav-pills .nav-link.active i {
+            color: #ffffff !important;
+            transform: scale(1.1);
+        }
+
+        .nav-pills .nav-link.active:hover {
+            box-shadow: 0 8px 22px rgba(79, 70, 229, 0.45);
+        }
+
+/* --- Full height sidebar --- */
+.vh-100 {
+    height: 100vh !important;
+}
+
+/* --- Ensure main content shifts right on desktop --- */
+@media (min-width: 768px) {
+    main.content-with-sidebar {
+        margin-left: 260px;
+        transition: margin-left 0.2s ease-in-out;
+    }
+}
+.alert {
+    transition: opacity 0.4s ease-in-out;
+}
+
+

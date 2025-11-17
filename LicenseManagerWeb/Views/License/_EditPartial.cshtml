@@ -1,0 +1,50 @@
+﻿@model LicenseManagerWeb.ViewModels.LicenseEditVM
+@Html.AntiForgeryToken()
+
+<form id="editLicenseForm" class="p-2">
+    <input type="hidden" name="Id" value="@Model.Id" />
+
+    <div class="mb-3">
+        <label for="LicenseKey" class="form-label">License Key</label>
+        <input id="LicenseKey" name="LicenseKey" value="@Model.LicenseKey" class="form-control" aria-label="License Key" />
+    </div>
+
+    <div class="mb-3">
+        <label for="HardwareId" class="form-label">Hardware ID</label>
+        <input id="HardwareId" name="HardwareId" value="@Model.HardwareId" class="form-control" aria-label="Hardware ID" />
+    </div>
+
+    <div class="mb-3">
+        <label for="CustomerName" class="form-label">Họ tên khách hàng</label>
+        <input id="CustomerName" name="CustomerName" value="@Model.CustomerName" class="form-control" aria-label="Họ tên khách hàng" />
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <label for="Email" class="form-label">Email</label>
+            <input id="Email" name="Email" value="@Model.Email" class="form-control" aria-label="Email" />
+        </div>
+        <div class="col-md-6 mb-3">
+            <label for="Phone" class="form-label">SĐT</label>
+            <input id="Phone" name="Phone" value="@Model.Phone" class="form-control" aria-label="Số điện thoại" />
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label for="ProductId" class="form-label">Sản phẩm</label>
+        <select id="ProductId" name="ProductId" class="form-select" aria-label="Chọn sản phẩm">
+            <option value="">-- Chọn sản phẩm --</option>
+            @foreach (var p in Model.Products)
+            {
+                <option value="@p.Id" @@(p.ProductCode == Model.ProductCode ? "selected" : "")>
+                    @p.ProductName (@p.ProductCode)
+                </option>
+            }
+        </select>
+    </div>
+
+    <div class="d-flex justify-content-end">
+        <button type="button" class="btn btn-secondary me-2" onclick="closeEdit()" aria-label="Hủy chỉnh sửa">Hủy</button>
+        <button type="button" class="btn btn-primary" onclick="saveLicenseAjax()" aria-label="Lưu giấy phép">Lưu</button>
+    </div>
+</form>

@@ -1,0 +1,66 @@
+﻿@model LicenseManagerWeb.Data.Product
+@{
+    ViewData["Title"] = "Thêm sản phẩm";
+}
+
+<h2 class="mb-4">Thêm sản phẩm mới</h2>
+
+<form asp-action="Create" method="post" class="row g-3">
+    <div class="col-md-6">
+        <label asp-for="ProductName" class="form-label"></label>
+        <input asp-for="ProductName" class="form-control" />
+    </div>
+    <div class="col-md-6">
+        <label asp-for="ProductCode" class="form-label"></label>
+        <input asp-for="ProductCode" class="form-control" />
+    </div>
+
+    <div class="col-md-12">
+        <label asp-for="ImageUrl" class="form-label">Link ảnh sản phẩm</label>
+        <input asp-for="ImageUrl" class="form-control" placeholder="https://example.com/image.jpg" />
+    </div>
+
+    <div class="col-md-12">
+        <label asp-for="ShortDescription" class="form-label"></label>
+        <textarea asp-for="ShortDescription" class="form-control"></textarea>
+    </div>
+    <div class="col-md-12">
+        <label asp-for="Description" class="form-label"></label>
+        <textarea asp-for="Description" class="form-control" rows="4"></textarea>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Author" class="form-label"></label>
+        <input asp-for="Author" class="form-control" />
+    </div>
+    <div class="col-md-4">
+        <label asp-for="LatestVersion" class="form-label"></label>
+        <input asp-for="LatestVersion" class="form-control" />
+    </div>
+    <div class="col-md-4">
+        <label asp-for="IsFree" class="form-label"></label>
+        <select asp-for="IsFree" class="form-select">
+            <option value="true">Miễn phí</option>
+            <option value="false">Trả phí</option>
+        </select>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="PriceVnd" class="form-label"></label>
+        <input asp-for="PriceVnd" class="form-control" />
+    </div>
+    <div class="col-md-4">
+        <label asp-for="FirstReleaseDate" class="form-label"></label>
+        <input asp-for="FirstReleaseDate" type="date" class="form-control" />
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Status" class="form-label"></label>
+        <select asp-for="Status" class="form-select">
+            <option value="active">Hoạt động</option>
+            <option value="inactive">Ẩn</option>
+        </select>
+    </div>
+
+    <div class="col-12 text-end">
+        <button type="submit" class="btn btn-success">Lưu</button>
+        <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+    </div>
+</form>

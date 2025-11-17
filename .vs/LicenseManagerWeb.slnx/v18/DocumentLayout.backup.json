@@ -1,0 +1,1285 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Exam-Dotnet\\LicenseManagerWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\licensemanagerweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\licensemanagerweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\controllers\\licensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\controllers\\licensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\controllers\\manageorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\controllers\\manageorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\user\\_formmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\user\\_formmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\helpers\\userextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\helpers\\userextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\licensemanagercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\licensemanagercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\models\\viewmodels\\productbuynowvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\models\\viewmodels\\productbuynowvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\models\\viewmodels\\orderhistoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\models\\viewmodels\\orderhistoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\models\\viewmodels\\uservms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\models\\viewmodels\\uservms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\orders\\purchase.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\orders\\purchase.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\orders\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\orders\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\models\\viewmodels\\productvms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\models\\viewmodels\\productvms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\models\\viewmodels\\purchasevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\models\\viewmodels\\purchasevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\models\\viewmodels\\profilevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\models\\viewmodels\\profilevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\manageorders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\manageorders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\manageorders\\_orderstable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\manageorders\\_orderstable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\orders\\confirm.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\orders\\confirm.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\orders\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\orders\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\models\\viewmodels\\licenseeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\models\\viewmodels\\licenseeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\license.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\license.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\activitylog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\activitylog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\profile\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\profile\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\error_log.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\error_log.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\models\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\models\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\license\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\license\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\license\\_editpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\license\\_editpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\wwwroot\\images\\default-avatar.png\\16ba47c7-07f2-43bf-9834-60cc366c28b4.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\wwwroot\\images\\default-avatar.png\\16ba47c7-07f2-43bf-9834-60cc366c28b4.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\shared\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\shared\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\licensehwbinding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\licensehwbinding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\licensehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\licensehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\socialaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\socialaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\wwwroot\\css\\license.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\wwwroot\\css\\license.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\models\\viewmodels\\licenseindexvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\models\\viewmodels\\licenseindexvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\wwwroot\\js\\license.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\wwwroot\\js\\license.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\data\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\data\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\user\\_usertablebody.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\user\\_usertablebody.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\wwwroot\\lib\\bootstrap\\license||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\wwwroot\\lib\\bootstrap\\license||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\wwwroot\\lib\\jquery\\dist\\jquery.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\wwwroot\\lib\\jquery\\dist\\jquery.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\models\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\models\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|d:\\exam-dotnet\\licensemanagerweb\\licensemanagerweb\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{99C81E9F-5FE5-0936-1F87-916195074285}|LicenseManagerWeb\\LicenseManagerWeb.csproj|solutionrelative:licensemanagerweb\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T10:04:58.94Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T10:09:33.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T10:09:14.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_FormModal.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\User\\_FormModal.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\User\\_FormModal.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\User\\_FormModal.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\User\\_FormModal.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T10:25:25.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManageOrdersController.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\ManageOrdersController.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Controllers\\ManageOrdersController.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\ManageOrdersController.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Controllers\\ManageOrdersController.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAUwK8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T02:36:14.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LicenseController.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\LicenseController.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Controllers\\LicenseController.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\LicenseController.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Controllers\\LicenseController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwLAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:40:22.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LicenseManagerWeb.csproj",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\LicenseManagerWeb.csproj",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\LicenseManagerWeb.csproj",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\LicenseManagerWeb.csproj*",
+              "RelativeToolTip": "LicenseManagerWeb\\LicenseManagerWeb.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T09:10:11.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T02:14:14.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LicenseManagerContext.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\LicenseManagerContext.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\LicenseManagerContext.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\LicenseManagerContext.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\LicenseManagerContext.cs",
+              "ViewState": "AgIAAEUCAAAAAAAAAAAIwGICAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:45:33.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductBuyNowVM.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\ProductBuyNowVM.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Models\\ViewModels\\ProductBuyNowVM.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\ProductBuyNowVM.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Models\\ViewModels\\ProductBuyNowVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T04:33:48.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderHistoryVM.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\OrderHistoryVM.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Models\\ViewModels\\OrderHistoryVM.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\OrderHistoryVM.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Models\\ViewModels\\OrderHistoryVM.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T01:26:20.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserVMs.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\UserVMs.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Models\\ViewModels\\UserVMs.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\UserVMs.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Models\\ViewModels\\UserVMs.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAkwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:11:49.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserExtensions.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Helpers\\UserExtensions.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Helpers\\UserExtensions.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Helpers\\UserExtensions.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Helpers\\UserExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:13:10.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\Order.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\Order.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\Order.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\Order.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:59:02.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Purchase.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Orders\\Purchase.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Orders\\Purchase.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Orders\\Purchase.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Orders\\Purchase.cshtml",
+              "ViewState": "AgIAAMwBAAAAAAAAAAAUwNwBAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T02:20:57.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Orders\\History.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Orders\\History.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Orders\\History.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Orders\\History.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T01:29:30.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T10:08:49.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\UserSession.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\UserSession.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\UserSession.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:39:32.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\UserProfile.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\UserProfile.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\UserProfile.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\UserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:39:30.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\Product.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\Product.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\Product.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\Product.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA2wDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:38:14.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFABAAAAAAAAAAAswG0BAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T10:08:47.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\OrderItem.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\OrderItem.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\OrderItem.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:39:57.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductVMs.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\ProductVMs.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Models\\ViewModels\\ProductVMs.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\ProductVMs.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Models\\ViewModels\\ProductVMs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T02:16:47.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Products\\Details.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAhwOAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T10:23:48.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProfileVM.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\ProfileVM.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Models\\ViewModels\\ProfileVM.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\ProfileVM.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Models\\ViewModels\\ProfileVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T02:16:38.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PurchaseVM.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\PurchaseVM.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Models\\ViewModels\\PurchaseVM.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\PurchaseVM.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Models\\ViewModels\\PurchaseVM.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T09:31:44.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAswNcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:39:25.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAcwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T02:32:52.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\ManageOrders\\Index.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\ManageOrders\\Index.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\ManageOrders\\Index.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\ManageOrders\\Index.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAswFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T02:37:06.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Orders\\Detail.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Orders\\Detail.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Orders\\Detail.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Orders\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T01:30:15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Confirm.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Orders\\Confirm.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Orders\\Confirm.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Orders\\Confirm.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Orders\\Confirm.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T01:32:04.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_OrdersTable.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\ManageOrders\\_OrdersTable.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\ManageOrders\\_OrdersTable.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\ManageOrders\\_OrdersTable.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\ManageOrders\\_OrdersTable.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T02:49:11.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Products\\Create.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T02:19:37.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Products\\Index.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T02:21:19.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T08:54:04.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAADwv6MAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:41:26.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\UserController.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Controllers\\UserController.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAIwNgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:12:41.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAAACYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T02:05:41.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Services\\EmailService.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Services\\EmailService.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Services\\EmailService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T03:09:28.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "LicenseEditVM.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\LicenseEditVM.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Models\\ViewModels\\LicenseEditVM.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\LicenseEditVM.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Models\\ViewModels\\LicenseEditVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:42:20.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\User.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\User.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\User.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\User.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:39:27.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "License.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\License.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\License.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\License.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\License.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T05:01:39.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ActivityLog.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\ActivityLog.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\ActivityLog.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\ActivityLog.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\ActivityLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:39:36.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Profile\\Profile.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Profile\\Profile.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Profile\\Profile.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Profile\\Profile.cshtml",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAAN0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T02:06:56.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "error_log.txt",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\error_log.txt",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\error_log.txt",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\error_log.txt",
+              "RelativeToolTip": "LicenseManagerWeb\\error_log.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-13T03:26:33.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Models\\ViewModels\\LoginVM.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Models\\ViewModels\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:39:58.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAcwKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T08:42:01.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\License\\Index.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\License\\Index.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\License\\Index.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\License\\Index.cshtml",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAcwO4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T04:19:31.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "_EditPartial.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\License\\_EditPartial.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\License\\_EditPartial.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\License\\_EditPartial.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\License\\_EditPartial.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T01:36:12.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Program.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Program.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Program.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Program.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAcwL8AAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:57:40.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Controllers\\ProfileController.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T02:06:15.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "16ba47c7-07f2-43bf-9834-60cc366c28b4.jpg - Bitmap [1536x2048, 24 bit, JPG]",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\images\\default-avatar.png\\16ba47c7-07f2-43bf-9834-60cc366c28b4.jpg",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\wwwroot\\images\\default-avatar.png\\16ba47c7-07f2-43bf-9834-60cc366c28b4.jpg",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\images\\default-avatar.png\\16ba47c7-07f2-43bf-9834-60cc366c28b4.jpg - Bitmap [1536x2048, 24 bit, JPG]",
+              "RelativeToolTip": "LicenseManagerWeb\\wwwroot\\images\\default-avatar.png\\16ba47c7-07f2-43bf-9834-60cc366c28b4.jpg - Bitmap [1536x2048, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-11-13T09:45:51.565Z",
+              "EditorCaption": " - Bitmap [1536x2048, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "_Sidebar.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Shared\\_Sidebar.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Shared\\_Sidebar.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Shared\\_Sidebar.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Shared\\_Sidebar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T02:02:07.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T08:42:30.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "LicenseManagerWeb\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-04T07:36:47.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T10:08:42.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\User\\Index.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T10:21:03.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T04:01:39.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "LicenseHwBinding.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\LicenseHwBinding.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\LicenseHwBinding.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\LicenseHwBinding.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\LicenseHwBinding.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:40:18.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "LicenseHistory.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\LicenseHistory.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\LicenseHistory.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\LicenseHistory.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\LicenseHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:50:45.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\appsettings.json",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\appsettings.json",
+              "RelativeToolTip": "LicenseManagerWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-30T09:01:01.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "libman.json",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\libman.json",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\libman.json",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\libman.json",
+              "RelativeToolTip": "LicenseManagerWeb\\libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T08:32:39.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "SocialAccount.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\SocialAccount.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\SocialAccount.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\SocialAccount.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\SocialAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T01:31:42.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "license.css",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\css\\license.css",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\wwwroot\\css\\license.css",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\css\\license.css",
+              "RelativeToolTip": "LicenseManagerWeb\\wwwroot\\css\\license.css",
+              "ViewState": "AgIAALEAAAAAAAAAAAAAAMYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-04T07:02:11.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "LicenseIndexVM.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\LicenseIndexVM.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Models\\ViewModels\\LicenseIndexVM.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\LicenseIndexVM.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Models\\ViewModels\\LicenseIndexVM.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwBIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:43:05.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "license.js",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\js\\license.js",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\wwwroot\\js\\license.js",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\js\\license.js",
+              "RelativeToolTip": "LicenseManagerWeb\\wwwroot\\js\\license.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-04T07:01:19.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Helpers\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Helpers\\PasswordHelper.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Helpers\\PasswordHelper.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Helpers\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:39:24.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\Notification.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Data\\Notification.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Data\\Notification.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Data\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T07:02:45.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "_UserTableBody.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\User\\_UserTableBody.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\User\\_UserTableBody.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\User\\_UserTableBody.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\User\\_UserTableBody.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T07:07:28.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "LICENSE",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\lib\\bootstrap\\LICENSE",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\wwwroot\\lib\\bootstrap\\LICENSE",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\lib\\bootstrap\\LICENSE",
+              "RelativeToolTip": "LicenseManagerWeb\\wwwroot\\lib\\bootstrap\\LICENSE",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-10T06:39:08.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "jquery.js",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+              "RelativeToolTip": "LicenseManagerWeb\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAAwBsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-07T08:32:29.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Models\\ViewModels\\RegisterVM.cs",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Models\\ViewModels\\RegisterVM.cs",
+              "RelativeToolTip": "LicenseManagerWeb\\Models\\ViewModels\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:40:24.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "LicenseManagerWeb\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T10:11:39.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\Properties\\launchSettings.json",
+              "RelativeToolTip": "LicenseManagerWeb\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-06T04:06:41.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "LicenseManagerWeb\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css",
+              "ToolTip": "D:\\Exam-Dotnet\\LicenseManagerWeb\\LicenseManagerWeb\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css",
+              "RelativeToolTip": "LicenseManagerWeb\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css",
+              "ViewState": "AgIAAOMuAAAAAAAAAADwv/wuAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-04T07:21:43.288Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

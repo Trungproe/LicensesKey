@@ -1,0 +1,125 @@
+﻿@model LicenseManagerWeb.ViewModels.UserFormVM
+
+<div class="modal fade" id="userFormModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form id="userForm" method="post" enctype="multipart/form-data" action="/User/CreateOrUpdate">
+                @Html.AntiForgeryToken()
+
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        @(Model.Id == 0 ? "Tạo tài khoản" : "Sửa tài khoản")
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <input type="hidden" name="Id" value="@Model.Id" />
+
+                    <div class="mb-3">
+                        <label class="form-label">Email <span class="text-danger">*</span></label>           
+                        <input name="Email"
+                               value="@Model.Email"
+                               type="email"
+                               class="form-control"
+                               required />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Họ và tên</label>
+                        <input name="FullName"
+                               value="@Model.FullName"
+                               class="form-control" />
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Vai trò</label>
+                            <input name="Role"
+                                   value="@Model.Role"
+                                   class="form-control"
+                                   placeholder="vd: admin, user" />
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Trạng thái</label>
+                            <input name="Status"
+                                   value="@Model.Status"
+                                   class="form-control"
+                                   placeholder="vd: active, inactive" />
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Avatar</label>
+                        <input name="AvatarFile"
+                               type="file"
+                               class="form-control"
+                               accept="image/*" />
+                    </div>
+
+                    <hr />
+
+                    <div class="mb-3">
+                        <label class="form-label">Mật khẩu</label>
+                        <input name="Password"
+                               type="password"
+                               class="form-control"
+                               autocomplete="new-password"
+                               placeholder="••••••••" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Xác nhận mật khẩu</label>
+                        <input name="ConfirmPassword"
+                               type="password"
+                               class="form-control"
+                               autocomplete="new-password"
+                               placeholder="••••••••" />
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button"
+                            class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Đóng
+                    </button>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-save me-1"></i> Lưu
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+    $(function () {
+        // ====== Submit form via AJAX ======
+        $('#userForm').on('submit', function (e) {
+            e.preventDefault();
+
+            var form = new FormData(this);
+
+            $.ajax({
+                url: $(this).attr('action'),
+                method: 'POST',
+                data: form,
+                processData: false,
+                contentType: false,
+                success: function (resp) {
+                    if (resp.success) {
+                        $('#userFormModal').modal('hide');
+                        location.reload();
+                    } else {
+                        alert(resp.message || 'Đã xảy ra lỗi!');
+                    }
+                },
+                error: function () {
+                    alert('Không thể gửi yêu cầu đến server.');
+                }
+            });
+        });
+    });
+</script>

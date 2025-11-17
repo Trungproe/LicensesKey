@@ -1,0 +1,42 @@
+﻿@model IEnumerable<LicenseManagerWeb.ViewModels.UserListItemVM>
+
+@if (Model.Any())
+{
+    foreach (var u in Model)
+    {
+        <tr>
+            <td>@u.Id</td>
+            <td>@u.Email</td>
+            <td>@u.FullName</td>
+            <td>@u.Role</td>
+            <td>
+                @if (u.Status == "active")
+                {
+                    <span class="badge bg-success">Active</span>
+                }
+                else
+                {
+                    <span class="badge bg-secondary">@u.Status</span>
+                }
+            </td>
+            <td>@(u.CreatedAt?.ToString("dd/MM/yyyy") ?? "-")</td>
+            <td>
+                <button data-id="@u.Id" class="btn btn-sm btn-primary btn-edit">
+                    <i class="fas fa-edit me-1"></i> Sửa
+                </button>
+
+                <button data-id="@u.Id" class="btn btn-sm btn-danger btn-delete">
+                    <i class="fas fa-trash me-1"></i> Xóa
+                </button>
+            </td>
+        </tr>
+    }
+}
+else
+{
+    <tr>
+        <td colspan="7" class="text-center text-muted py-3">
+            Không có tài khoản nào được tìm thấy.
+        </td>
+    </tr>
+}

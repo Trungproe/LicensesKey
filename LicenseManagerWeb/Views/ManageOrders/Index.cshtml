@@ -1,0 +1,164 @@
+﻿@model List<LicenseManagerWeb.Data.Order>
+@{
+    ViewData["Title"] = "Quản lý đơn hàng";
+}
+
+<link href="~/css/site.css" rel="stylesheet" />
+
+<div class="container mt-5">
+    <h2 class="mb-4 text-center">Quản lý đơn hàng</h2>
+
+    <!-- Bộ lọc tìm kiếm -->
+    <form method="get" class="row mb-4">
+        <div class="col-md-4">
+            <input type="text" name="search" value="@ViewBag.Search"
+                   class="form-control" placeholder="Tìm theo mã đơn, khách hàng, email, sản phẩm..." />
+        </div>
+
+        <div class="col-md-3">
+            <select name="status" class="form-select">
+                <option value="">Tất cả trạng thái</option>
+               <option value="pending" selected="@(ViewBag.Status == "pending")">Chưa xử lý</option>
+<option value="processed" selected="@(ViewBag.Status == "processed")">Đã xử lý</option>
+
+            </select>
+        </div>
+
+        <div class="col-md-2">
+            <button class="btn btn-primary w-100">Lọc</button>
+        </div>
+
+        <div class="col-md-2">
+            <a href="@Url.Action("Index")" class="btn btn-secondary w-100">Xóa lọc</a>
+        </div>
+    </form>
+
+    @if (TempData["Message"] != null)
+    {
+        <div class="alert alert-success">@TempData["Message"]</div>
+    }
+
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>Mã đơn</th>
+                <th>Khách hàng</th>
+                <th>Sản phẩm</th>
+                <th>Tổng tiền</th>
+                <th>Trạng thái</th>
+                <th>Ngày tạo</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var o in Model)
+            {
+                <tr>
+                    <td>@o.OrderCode</td>
+                    <td>
+                        @o.BillingName <br />
+                        <small>@o.BillingEmail</small>
+                    </td>
+                    <td>
+                        @foreach (var item in o.OrderItems)
+                        {
+                            <div>@item.Product?.ProductName</div>
+                        }
+                    </td>
+                    <td>@(o.TotalAmount?.ToString("N2") ?? "0") @o.Currency</td>
+                    <td id="status-@o.Id">@o.PaymentStatus</td>
+                    <td>@(o.CreatedAt?.ToString("dd/MM/yyyy HH:mm") ?? "-")</td>
+                    <td>
+                        @if (o.PaymentStatus != "processed" && o.PaymentStatus != "paid")
+                        {
+                            <button class="btn btn-success btn-sm btn-process" data-id="@o.Id">Xử lý</button>
+                        }
+                        else
+                        {
+                            <span class="badge bg-success">Đã xử lý</span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+    <script>
+        $(function () {
+            // === XỬ LÝ ĐƠN HÀNG (GIỮ NGUYÊN) ===
+            $('.btn-process').on('click', function () {
+                if (!confirm('Bạn có chắc muốn xử lý đơn này và mở trang tạo license?')) return;
+
+                var id = $(this).data('id');
+                var $btn = $(this);
+                $btn.prop('disabled', true).text('Đang xử lý...');
+
+                $.ajax({
+                    url: '@Url.Action("ProcessOrder", "Orders")',
+                    method: 'POST',
+                    data: {
+                        id: id,
+                        __RequestVerificationToken: $('input[name="__RequestVerificationToken"]').first().val()
+                    },
+                    success: function (res) {
+                        if (res.success) {
+                            window.location = res.redirect;
+                        } else {
+                            alert(res.message || 'Xử lý thất bại');
+                            $btn.prop('disabled', false).text('Xử lý');
+                        }
+                    },
+                    error: function () {
+                        alert('Lỗi server khi xử lý.');
+                        $btn.prop('disabled', false).text('Xử lý');
+                    }
+                });
+            });
+
+            // ======================================================
+            // ✅ TÌM KIẾM REALTIME + LỌC REALTIME KHÔNG CẦN NÚT LỌC
+            // ======================================================
+
+            let typingTimer;
+            const delay = 300; // đợi 300ms sau khi gõ xong
+
+            function applyFilter() {
+                let search = $('input[name="search"]').val();
+                let status = $('select[name="status"]').val();
+
+                $.ajax({
+                    url: '@Url.Action("Index", "ManageOrders")',
+                    method: 'GET',
+                    data: { search: search, status: status },
+                    success: function (html) {
+                        // Chỉ cập nhật lại bảng dữ liệu → không reload trang
+                        let tableBody = $(html).find("table tbody").html();
+                        $("table tbody").html(tableBody);
+                    }
+                });
+            }
+
+            // 1️⃣ Tìm kiếm realtime khi gõ
+            $('input[name="search"]').on('keyup', function () {
+                clearTimeout(typingTimer);
+                typingTimer = setTimeout(applyFilter, delay);
+            });
+
+            // 2️⃣ Khi xóa hết ô tìm kiếm → load lại dữ liệu gốc
+            $('input[name="search"]').on('keydown', function () {
+                clearTimeout(typingTimer);
+            });
+
+            // 3️⃣ Tự động lọc theo trạng thái khi thay đổi dropdown
+            $('select[name="status"]').on('change', function () {
+                applyFilter();
+            });
+        });
+    </script>
+}
+
+}

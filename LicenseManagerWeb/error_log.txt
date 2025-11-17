@@ -1,0 +1,16 @@
+
+===============================
+🕒 2025-11-12 15:11:56
+📍 Lỗi tại bước: Cập nhật trạng thái đơn
+❌ An error occurred while saving the entity changes. See the inner exception for details.
+🔍 The UPDATE statement conflicted with the CHECK constraint "CK__orders__payment___778AC167". The conflict occurred in database "license_manager", table "dbo.orders", column 'payment_status'.
+🧩 
+===============================
+
+===============================
+🕒 2025-11-12 15:11:56
+📍 Lỗi khi xử lý đơn (ProcessOrder)
+❌ An error occurred while saving the entity changes. See the inner exception for details.
+🔍 The UPDATE statement conflicted with the CHECK constraint "CK__orders__payment___778AC167". The conflict occurred in database "license_manager", table "dbo.orders", column 'payment_status'.
+🧩 
+===============================

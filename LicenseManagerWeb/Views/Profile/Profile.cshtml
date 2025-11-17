@@ -1,0 +1,222 @@
+﻿@model LicenseManagerWeb.Models.ViewModels.ProfileVM
+@{
+    ViewData["Title"] = "Thông tin cá nhân";
+}
+
+<link href="https://cdn.materialdesignicons.com/7.4.47/css/materialdesignicons.min.css" rel="stylesheet" />
+
+<style>
+    .fade-in {
+        opacity: 0;
+        animation: fadeIn 0.6s ease-in forwards;
+    }
+
+    @@keyframes fadeIn { to { opacity: 1; } }
+
+    .avatar-wrapper {
+        position: relative;
+        display: inline-block;
+        width: 130px;
+        height: 130px;
+    }
+
+    .avatar-wrapper img {
+        width: 130px;
+        height: 130px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 3px solid #fff;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .avatar-wrapper:hover img {
+        transform: scale(1.03);
+    }
+
+    .avatar-upload-btn {
+        position: absolute;
+        bottom: 5px;
+        right: 5px;
+        background-color: #ffffff;
+        border: 1px solid #dee2e6;
+        border-radius: 50%;
+        width: 38px;
+        height: 38px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+        transition: all 0.2s ease;
+        z-index: 5;
+    }
+
+    .avatar-upload-btn:hover {
+        background-color: #f8f9fa;
+        transform: scale(1.1);
+    }
+
+    .avatar-upload-btn i {
+        font-size: 20px;
+        color: #495057;
+    }
+
+    #alertBox {
+        transition: opacity 0.5s ease;
+    }
+</style>
+
+<div class="page-header mb-4 fade-in">
+    <h3 class="page-title fw-bold text-primary">
+        <i class="mdi mdi-account-circle-outline me-2"></i> Thông tin tài khoản
+    </h3>
+</div>
+
+<div class="row justify-content-center fade-in">
+    <div class="col-lg-8 col-md-10">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-body p-4">
+                <form id="profileForm" enctype="multipart/form-data" class="needs-validation" novalidate>
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="Id" value="@Model.Id" />
+
+                    <!-- Avatar -->
+                    <div class="text-center mb-4">
+                        <div class="avatar-wrapper">
+                            <img id="avatarPreview"
+                                 src="@(!string.IsNullOrEmpty(Model.AvatarUrl) 
+                                        ? Model.AvatarUrl 
+                                        : "https://i.pinimg.com/736x/af/5e/a4/af5ea4248ae21dd1d2d1de0c2240a47d.jpg")"
+                                 alt="Avatar" />
+
+                            <label for="avatarInput" class="avatar-upload-btn" title="Đổi ảnh đại diện">
+                                <i class="mdi mdi-camera"></i>
+                            </label>
+
+                            <input type="file" name="AvatarFile" id="avatarInput" class="d-none" accept="image/*" />
+                        </div>
+                    </div>
+
+                    <!-- Full Name -->
+                    <div class="form-group mb-3">
+                        <label class="form-label fw-semibold">
+                            <i class="mdi mdi-account-outline me-1"></i> Họ và tên
+                        </label>
+                        <input type="text" class="form-control form-control-lg" name="FullName" value="@Model.FullName" required />
+                        <div class="invalid-feedback">Vui lòng nhập họ tên.</div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group mb-3">
+                        <label class="form-label fw-semibold">
+                            <i class="mdi mdi-email-outline me-1"></i> Email
+                        </label>
+                        <div class="input-group input-group-lg">
+                            <input type="email" id="emailInput" class="form-control" name="Email" value="@Model.Email" required />
+                            <button type="button" class="btn btn-outline-primary" id="btnSendOtp">
+                                <i class="mdi mdi-send"></i> Gửi OTP
+                            </button>
+                        </div>
+                        <input type="text" name="EmailOtp" id="emailOtp" class="form-control mt-2" placeholder="Nhập mã OTP nếu đổi email" />
+                    </div>
+
+                    <hr class="my-4" />
+
+                    <h5 class="fw-bold mb-3 text-secondary">
+                        <i class="mdi mdi-lock-outline me-1"></i> Đổi mật khẩu (không bắt buộc)
+                    </h5>
+
+                    <div class="form-group mb-3">
+                        <label class="form-label">Mật khẩu hiện tại</label>
+                        <input type="password" class="form-control form-control-lg" name="CurrentPassword" />
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label class="form-label">Mật khẩu mới</label>
+                        <input type="password" class="form-control form-control-lg" name="NewPassword" />
+                    </div>
+
+                    <div class="form-group mb-4">
+                        <label class="form-label">Nhập lại mật khẩu mới</label>
+                        <input type="password" class="form-control form-control-lg" name="ConfirmPassword" />
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg w-100 rounded-3">
+                        <i class="mdi mdi-content-save-outline me-1"></i> Lưu thay đổi
+                    </button>
+                </form>
+
+                <div id="alertBox" class="alert mt-4 d-none text-center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            document.querySelectorAll('.fade-in').forEach(el => el.style.opacity = "1");
+        });
+
+        $("#avatarInput").change(function (e) {
+            const file = e.target.files[0];
+            if (file) {
+                $("#avatarPreview").attr("src", URL.createObjectURL(file));
+            }
+        });
+
+        $("#btnSendOtp").click(function () {
+            const email = $("#emailInput").val();
+            if (!email) return showAlert("Vui lòng nhập email trước khi gửi OTP.", false);
+
+            $("#btnSendOtp").prop("disabled", true).html('<span class="spinner-border spinner-border-sm me-1"></span> Đang gửi...');
+            $.post("/Profile/SendEmailOtp", { email: email }, function (res) {
+                showAlert(res.message, res.success);
+                $("#btnSendOtp").prop("disabled", false).html('<i class="mdi mdi-send"></i> Gửi OTP');
+            }).fail(() => {
+                showAlert("Không thể gửi OTP. Vui lòng thử lại sau.", false);
+                $("#btnSendOtp").prop("disabled", false).html('<i class="mdi mdi-send"></i> Gửi OTP');
+            });
+        });
+
+        $("#profileForm").submit(function (e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            const token = $('input[name="__RequestVerificationToken"]').val();
+
+            $.ajax({
+                url: "/Profile/UpdateProfile",
+                type: "POST",
+                data: formData,
+                processData: false,
+                contentType: false,
+                headers: { "RequestVerificationToken": token },
+                beforeSend: function () {
+                    showAlert("Đang lưu thay đổi...", true);
+                },
+                success: function (res) {
+                    showAlert(res.message, res.success);
+                    if (res.success) {
+                        if ($("#sidebar_name").length) $("#sidebar_name").text(res.fullName);
+                        if ($("#sidebar_email").length) $("#sidebar_email").text(res.email);
+                        if ($("#sidebar_avatar").length) $("#sidebar_avatar").attr("src", res.avatarUrl);
+                        $("#avatarPreview").attr("src", res.avatarUrl);
+                    }
+                },
+                error: function () {
+                    showAlert("Lỗi khi cập nhật. Vui lòng thử lại.", false);
+                }
+            });
+        });
+
+        function showAlert(msg, success) {
+            let alert = $("#alertBox");
+            alert.removeClass("d-none alert-success alert-danger");
+            alert.addClass(success ? "alert-success" : "alert-danger");
+            alert.html(`<i class="mdi ${success ? "mdi-check-circle-outline" : "mdi-alert-circle-outline"} me-1"></i> ${msg}`);
+            alert.fadeIn(200);
+            setTimeout(() => alert.fadeOut(500, () => alert.addClass("d-none")), 4000);
+        }
+    </script>
+}

@@ -1,0 +1,229 @@
+﻿@model LicenseManagerWeb.Data.Product
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<style>
+    body {
+        background-color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        color: #1e293b;
+    }
+
+    .product-detail {
+        max-width: 1100px;
+        margin: 60px auto;
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+    }
+
+    .header {
+        background: linear-gradient(135deg, #1E3A8A, #2563EB);
+        color: white;
+        padding: 32px;
+    }
+
+        .header h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+    .content {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        padding: 40px;
+    }
+
+    .product-image {
+        flex: 1 1 40%;
+        text-align: center;
+    }
+
+        .product-image img {
+            width: 100%;
+            max-width: 420px;
+            border-radius: 12px;
+            object-fit: cover;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+            .product-image img:hover {
+                transform: scale(1.02);
+            }
+
+    .product-info {
+        flex: 1 1 55%;
+    }
+
+    .info-table {
+        width: 100%;
+        font-size: 0.96rem;
+    }
+
+        .info-table th {
+            color: #64748b;
+            font-weight: 600;
+            width: 40%;
+            padding: 6px 0;
+        }
+
+        .info-table td {
+            padding: 6px 0;
+            color: #0f172a;
+        }
+
+    .price-box {
+        background: #f1f5f9;
+        border-radius: 10px;
+        padding: 15px 20px;
+        margin-top: 16px;
+    }
+
+        .price-box span {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #1d4ed8;
+        }
+
+    .desc-section {
+        border-top: 1px solid #e5e7eb;
+        padding: 30px 40px;
+        background: #f9fafb;
+    }
+
+        .desc-section h4 {
+            font-weight: 700;
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+    .desc-box {
+        background: white;
+        border-radius: 10px;
+        padding: 18px;
+        line-height: 1.7;
+        color: #334155;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    .btn-buy {
+        background: #0ea5e9;
+        border: none;
+        border-radius: 8px;
+        color: white;
+        font-weight: 600;
+        padding: 10px 24px;
+        transition: all 0.25s;
+    }
+
+        .btn-buy:hover {
+            background: #0284c7;
+            transform: translateY(-2px);
+        }
+
+    .btn-back {
+        background: transparent;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        color: #475569;
+        font-weight: 600;
+        padding: 10px 24px;
+        transition: all 0.25s;
+    }
+
+        .btn-back:hover {
+            color: #1d4ed8;
+            border-color: #93c5fd;
+        }
+
+    @@media (max-width: 768px) {
+        .content {
+            flex-direction: column;
+            padding: 24px;
+        }
+
+        .desc-section {
+            padding: 20px;
+        }
+    }
+</style>
+
+<div class="product-detail">
+    <div class="header">
+        <h2>@Model.ProductName</h2>
+        <p class="mb-0">@Model.ShortDescription</p>
+    </div>
+
+    <div class="content">
+        <div class="product-image">
+            <img src="@(!string.IsNullOrEmpty(Model.ImageUrl) ? Model.ImageUrl : "/images/default-product.png")"
+                 alt="@Model.ProductName">
+        </div>
+
+        <div class="product-info">
+            <table class="info-table">
+                <tr><th>Mã sản phẩm:</th><td>@Model.ProductCode</td></tr>
+                <tr><th>Nhóm:</th><td>@(Model.Group?.GroupName ?? "Không có")</td></tr>
+                <tr><th>Tác giả:</th><td>@Model.Author</td></tr>
+                <tr><th>Phiên bản mới nhất:</th><td>@Model.LatestVersion</td></tr>
+                <tr><th>Phát hành lần đầu:</th><td>@(Model.FirstReleaseDate?.ToString("dd/MM/yyyy") ?? "Không rõ")</td></tr>
+                <tr><th>Cập nhật gần nhất:</th><td>@(Model.LastUpdateTime?.ToString("dd/MM/yyyy HH:mm") ?? "Không có")</td></tr>
+                <tr>
+                    <th>Trạng thái:</th>
+                    <td>
+                        @if (Model.Status?.ToLower() == "active")
+                        {
+                            <span class="badge bg-success">Đang hoạt động</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">Tạm ngừng</span>
+                        }
+                    </td>
+                </tr>
+                <tr><th>Miễn phí:</th><td>@(Model.IsFree == true ? "Có" : "Không")</td></tr>
+            </table>
+
+            <div class="price-box">
+                @if (Model.IsFree == true)
+                {
+                    <span class="text-success">Miễn phí</span>
+                }
+                else
+                {
+                    <span>@(Model.PriceVnd?.ToString("N0") ?? "0") ₫</span>
+                    <small class="text-muted">(~@((Model.PriceUsd ?? 0).ToString("N2")) USD)</small>
+                }
+            </div>
+
+            <div class="mt-4 d-flex gap-3">
+                @if (User.Identity.IsAuthenticated)
+                {
+                    <a href="@Url.Action("Purchase", "Orders", new { productId = Model.Id })"  
+                       class="btn-block btn-buy">
+                        <i class="bi bi-cart"></i> Mua ngay
+                    </a>
+                }
+                else
+                {
+                    <a href="@Url.Action("Login", "Account", new { returnUrl = Url.Action("Purchase", "Orders", new { productId = Model.Id }) })"
+                       class="btn-block btn-buy">
+                        <i class="bi bi-cart"></i> Mua ngay
+                    </a>
+                }
+
+                <a href="/Home" class="btn btn-back">
+                    <i class="bi bi-arrow-left"></i> Quay lại
+                </a>
+            </div>
+        </div>
+    </div>
+    </div>
+</div>

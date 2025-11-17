@@ -1,0 +1,30 @@
+﻿@model LicenseManagerWeb.ViewModels.PurchaseVM
+@{
+    ViewData["Title"] = "Xác nhận đơn hàng";
+}
+
+<div class="container mt-5">
+    <div class="card p-4 shadow">
+        <h3 class="mb-4 text-center">Xác nhận đơn hàng</h3>
+
+        <p><strong>Họ tên:</strong> @Model.FullName</p>
+        <p><strong>Email:</strong> @Model.Email</p>
+        <p><strong>Số điện thoại:</strong> @Model.Phone</p>
+        <p><strong>Sản phẩm:</strong> @(Model.Products?.FirstOrDefault(p => p.Id == Model.ProductId)?.ProductName)</p>
+        <p><strong>Giá:</strong> @(Model.PriceVnd ?? 0) @Model.Currency</p>
+        <p><strong>Hardware ID:</strong> @Model.HardwareId</p>
+
+        <form asp-action="CreateOrder" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" asp-for="FullName" />
+            <input type="hidden" asp-for="Phone" />
+            <input type="hidden" asp-for="Email" />
+            <input type="hidden" asp-for="ProductId" />
+            <input type="hidden" asp-for="HardwareId" />
+
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-success px-5">Gửi đơn hàng</button>
+            </div>
+        </form>
+    </div>
+</div>

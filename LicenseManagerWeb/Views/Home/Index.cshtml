@@ -1,0 +1,373 @@
+﻿@using System.Security.Claims
+@{
+    ViewData["Title"] = "Trang chủ - Danh sách sản phẩm";
+    var isAuthenticated = User?.Identity?.IsAuthenticated ?? false;
+    var displayName = isAuthenticated ? User.FindFirst(ClaimTypes.Name)?.Value ?? User.Identity.Name : "Khách";
+}
+
+@model IEnumerable<LicenseManagerWeb.Data.Product>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        font-family: 'Inter', sans-serif;
+        background-color: #F8FAFC;
+        color: #1F2937;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* TOP BAR */
+    .top-bar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: linear-gradient(90deg, #1E3A8A, #2563EB);
+        color: white;
+        padding: 12px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 1rem;
+        font-weight: 500;
+        z-index: 1000;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .top-bar-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 600;
+    }
+
+    .top-bar-right {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+        .top-bar-right a, .top-bar-right button {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            background: transparent;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 8px;
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+            .top-bar-right a:hover, .top-bar-right button:hover {
+                background: rgba(255,255,255,0.12);
+                transform: translateY(-2px);
+            }
+
+    /* HERO */
+    .hero {
+        height: 40vh;
+        background: linear-gradient(135deg, #1E3A8A, #3B82F6);
+        color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        margin-top: 70px;
+        margin-bottom: 40px;
+    }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.05rem;
+            opacity: 0.95;
+        }
+
+    /* PRODUCT GRID */
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 1.6rem;
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 20px 80px;
+    }
+
+    .product-card {
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+        overflow: hidden;
+        transition: transform .28s ease, box-shadow .28s ease;
+        display: flex;
+        flex-direction: column;
+        min-height: 420px;
+    }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 18px 40px rgba(15,23,42,0.12);
+        }
+
+    .product-img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        background: #E5E7EB;
+    }
+
+    .product-body {
+        padding: 16px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .product-name {
+        font-weight: 700;
+        color: #0f172a;
+        margin-bottom: 8px;
+        font-size: 1.05rem;
+    }
+
+    .product-desc {
+        color: #475569;
+        font-size: 0.95rem;
+        line-height: 1.35;
+        flex: 1;
+        margin-bottom: 8px;
+    }
+
+    /*
+          Footer layout as image:
+          - Price at top-left (prominent, red with subtle underline)
+          - Buttons stacked vertically (full width within card, consistent spacing)
+        */
+    .product-footer {
+        padding: 14px;
+        border-top: 1px solid #eef2f7;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .price-left {
+        color: #e11d48; /* red like image */
+        font-weight: 800;
+        font-size: 1.25rem;
+        text-decoration: underline;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 6px;
+        margin-bottom: 6px;
+        align-self: flex-start; /* left aligned */
+    }
+
+    .stacked-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn-block {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: 8px;
+        font-weight: 700;
+        font-size: 0.98rem;
+        border: 1px solid transparent;
+        cursor: pointer;
+        transition: transform .15s ease, box-shadow .15s ease, opacity .15s ease;
+        text-decoration: none;
+        color: white;
+    }
+
+    .btn-outline {
+        background: transparent;
+        color: #374151;
+        border-color: #d1d5db;
+        font-weight: 600;
+        justify-content: flex-start;
+    }
+
+    .btn-download {
+        background: #6b7280;
+        color: #fff;
+    }
+
+    .btn-buy {
+        background: #0ea5a4; /* teal/blue-green */
+        color: white;
+    }
+
+    .btn-view {
+        background: transparent;
+        color: #374151;
+        border: 1px solid #d1d5db;
+    }
+
+    /* focus/hover */
+    .btn-block:hover {
+        transform: translateY(-2px);
+        opacity: 0.98;
+        box-shadow: 0 6px 18px rgba(15,23,42,0.08);
+    }
+
+    .btn-buy:hover {
+        filter: brightness(.96);
+    }
+
+    .btn-download:hover {
+        filter: brightness(.96);
+    }
+
+    .btn-view:hover {
+        background: #f8fafc;
+    }
+
+    /* small screens: a bit tighter */
+    @@media (max-width: 576px) {
+        .product-grid {
+            gap: 1rem;
+            padding: 0 12px 40px;
+        }
+
+        .product-card {
+            min-height: 380px;
+        }
+
+        .top-bar {
+            padding: 10px 16px;
+        }
+
+        .hero {
+            height: 34vh;
+            padding: 12px;
+        }
+    }
+
+    footer {
+        background: #f3f4f6;
+        color: #475569;
+        text-align: center;
+        padding: 18px;
+        margin-top: 20px;
+    }
+
+    .btn-block{
+		text-decoration: none;
+    }
+
+    .btn-buy {
+        text-decoration: none;
+    }
+</style>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <div class="top-bar-left">
+        <i class="bi bi-clock-history"></i>
+        <span id="clock">--:--:--</span>
+    </div>
+
+    <div class="top-bar-right">
+        @if (isAuthenticated)
+        {
+            <span>👋 Xin chào, <strong>@displayName</strong></span>
+            <form asp-controller="Account" asp-action="Logout" method="post" style="display:inline;">
+                @Html.AntiForgeryToken()
+                <button type="submit" style="background:transparent;border:none;color:white;cursor:pointer;">
+                    <i class="bi bi-box-arrow-right"></i> Đăng xuất
+                </button>
+            </form>
+        }
+        else
+        {
+            <a href="@Url.Action("Login", "Account")"><i class="bi bi-box-arrow-in-right"></i> Đăng nhập</a>
+            <a href="@Url.Action("Register", "Account")"><i class="bi bi-person-plus"></i> Đăng ký</a>
+        }
+    </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Danh sách sản phẩm</h1>
+    <p>Khám phá phần mềm bản quyền chất lượng cao cho bạn</p>
+</section>
+
+<!-- PRODUCT GRID -->
+<div class="product-grid">
+    @foreach (var item in Model)
+    {
+        <div class="product-card">
+            <img src="@(string.IsNullOrWhiteSpace(item.ImageUrl) ? "/images/default-product.png" : item.ImageUrl)" alt="@item.ProductName" class="product-img" />
+            <div class="product-body">
+                <div class="product-name">@item.ProductName</div>
+                <div class="product-desc">@item.ShortDescription</div>
+            </div>
+
+            <div class="product-footer">
+                <!-- Giá hiển thị bên trái, ở trên cùng (như ảnh) -->
+                <div class="price-left">@String.Format("{0:N0} đ", item.PriceVnd ?? 0)</div>
+
+                <!-- Nút xếp dọc, full width -->
+                <div class="stacked-buttons">
+                    <!-- Xem chi tiết (outline) -->
+                    <a class="btn-block btn-view" href="@Url.Action("Details", "Products", new { id = item.Id })">
+                        <i class="bi bi-eye"></i> Xem chi tiết
+                    </a>
+
+                    <!-- Mua ngay -->
+                    <!-- Thay đổi ở phần nút Mua ngay -->
+                    @if (User.Identity.IsAuthenticated)
+                    {
+                        <a href="@Url.Action("Purchase", "Orders", new { productId = item.Id })"
+                           class="btn-block btn-buy">
+                            <i class="bi bi-cart"></i> Mua ngay
+                        </a>
+                    }
+                    else
+                    {
+                        <a href="@Url.Action("Login", "Account", new { returnUrl = Url.Action("Purchase", "Orders", new { productId = item.Id }) })"
+                           class="btn-block btn-buy">
+                            <i class="bi bi-cart"></i> Mua ngay
+                        </a>
+                    }
+
+
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<footer>
+    &copy; @DateTime.Now.Year License Manager — All rights reserved.
+</footer>
+
+<!-- SCRIPT HIỂN THỊ GIỜ -->
+<script>
+    function updateClock() {
+        const now = new Date();
+        const h = String(now.getHours()).padStart(2, '0');
+        const m = String(now.getMinutes()).padStart(2, '0');
+        const s = String(now.getSeconds()).padStart(2, '0');
+        document.getElementById('clock').textContent = `${h}:${m}:${s}`;
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+</script>

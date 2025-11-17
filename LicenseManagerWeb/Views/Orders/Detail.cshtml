@@ -1,0 +1,98 @@
+﻿@model LicenseManagerWeb.Data.Order
+@{
+    ViewData["Title"] = "Chi tiết đơn hàng";
+    // cast ViewBag.Licenses an toàn
+    var licenses = ViewBag.Licenses as List<LicenseManagerWeb.Data.License> ?? new List<LicenseManagerWeb.Data.License>();
+}
+
+<div class="container mt-5">
+    <div class="card p-4 shadow">
+        <h3 class="mb-4">Chi tiết đơn hàng</h3>
+
+        <p><strong>Mã đơn:</strong> @Model.OrderCode</p>
+        <p><strong>Khách hàng:</strong> @Model.BillingName</p>
+        <p><strong>Email:</strong> @Model.BillingEmail</p>
+        <p><strong>Điện thoại:</strong> @Model.BillingPhone</p>
+        <p><strong>Tổng tiền:</strong> @(Model.TotalAmount?.ToString("N2") ?? "-") @Model.Currency</p>
+        <p><strong>Phương thức thanh toán:</strong> @Model.PaymentMethod</p>
+        <p><strong>Trạng thái thanh toán:</strong> @Model.PaymentStatus</p>
+        <p><strong>Ngày tạo:</strong> @(Model.CreatedAt?.ToString("dd/MM/yyyy HH:mm") ?? "-")</p>
+
+        <hr />
+
+        <h5>Sản phẩm trong đơn hàng:</h5>
+        @if (Model.OrderItems != null && Model.OrderItems.Any())
+        {
+            <table class="table table-bordered mt-3">
+                <thead class="table-light">
+                    <tr>
+                        <th>#</th>
+                        <th>Sản phẩm</th>
+                        <th>Số lượng</th>
+                        <th>Đơn giá</th>
+                        <th>Thành tiền</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var (item, index) in Model.OrderItems.Select((v, i) => (v, i + 1)))
+                    {
+                        <tr>
+                            <td>@index</td>
+                            <td>@item.Product?.ProductName</td>
+                            <td>@(item.Quantity ?? 0)</td>
+                            <td>@(item.UnitPrice?.ToString("N2") ?? "-") @Model.Currency</td>
+                            <td>@(item.TotalPrice?.ToString("N2") ?? ((item.UnitPrice ?? 0).ToString("N2"))) @Model.Currency</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <p>Không có sản phẩm nào trong đơn hàng.</p>
+        }
+
+        <hr />
+
+        <h5>Thông tin License:</h5>
+        @if (licenses.Any())
+        {
+            <table class="table table-striped mt-3">
+                <thead class="table-light">
+                    <tr>
+                        <th>Mã License</th>
+                        <th>Trạng thái</th>
+                        <th>Ngày cấp</th>
+                        <th>Ngày hết hạn</th>
+                        <th>Hardware ID</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var lic in licenses)
+                    {
+                        // try to get HW id from bindings if any
+                        var hw = lic.LicenseHwBindings != null && lic.LicenseHwBindings.Any()
+                        ? lic.LicenseHwBindings.First().HardwareId
+                        : "-";
+
+                        <tr>
+                            <td>@lic.LicenseKey</td>
+                            <td>@(lic.Status ?? "-")</td>
+                            <td>@(lic.IssueDate?.ToString("dd/MM/yyyy") ?? "-")</td>
+                            <td>@(lic.ExpiryDate?.ToString("dd/MM/yyyy") ?? "-")</td>
+                            <td>@(hw ?? "-")</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <p>Chưa có license nào được cấp cho đơn hàng này.</p>
+        }
+
+        <div class="mt-4">
+            <a asp-action="History" class="btn btn-secondary">← Quay lại</a>
+        </div>
+    </div>
+</div>

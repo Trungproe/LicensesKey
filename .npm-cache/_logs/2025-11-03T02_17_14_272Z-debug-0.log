@@ -1,0 +1,36 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.16.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\Exam-Dotnet\LicenseManagerWeb\.npmrc
+5 silly config load:file:C:\Users\ThinkPad\.npmrc
+6 silly config load:file:C:\Users\ThinkPad\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install sweetalert2
+8 verbose argv "install" "sweetalert2"
+9 verbose logfile logs-max:10 dir:D:\Exam-Dotnet\LicenseManagerWeb\.npm-cache\_logs\2025-11-03T02_17_14_272Z-
+10 verbose logfile D:\Exam-Dotnet\LicenseManagerWeb\.npm-cache\_logs\2025-11-03T02_17_14_272Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest sweetalert2@*
+15 silly packumentCache full:https://registry.npmjs.org/sweetalert2 cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/sweetalert2 541ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/sweetalert2 set size:undefined disposed:false
+18 silly placeDep ROOT sweetalert2@11.26.3 OK for:  want: *
+19 silly reify moves {}
+20 http fetch GET 200 https://registry.npmjs.org/npm 717ms
+21 http cache sweetalert2@https://registry.npmjs.org/sweetalert2/-/sweetalert2-11.26.3.tgz 1ms (cache hit)
+22 silly tarball no local data for sweetalert2@https://registry.npmjs.org/sweetalert2/-/sweetalert2-11.26.3.tgz. Extracting by manifest.
+23 http fetch GET 200 https://registry.npmjs.org/sweetalert2/-/sweetalert2-11.26.3.tgz 258ms (cache miss)
+24 silly ADD node_modules/sweetalert2
+25 verbose cwd D:\Exam-Dotnet\LicenseManagerWeb
+26 verbose os Windows_NT 10.0.26100
+27 verbose node v22.16.0
+28 verbose npm  v10.9.2
+29 notice
+29 notice New major version of npm available! 10.9.2 -> 11.6.2
+29 notice Changelog: https://github.com/npm/cli/releases/tag/v11.6.2
+29 notice To update run: npm install -g npm@11.6.2
+29 notice  { force: true, [Symbol(proc-log.meta)]: true }
+30 verbose exit 0
+31 info ok

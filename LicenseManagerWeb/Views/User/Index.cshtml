@@ -1,0 +1,156 @@
+﻿@model LicenseManagerWeb.ViewModels.UserIndexVM
+@{
+    ViewData["Title"] = "Quản lý tài khoản";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h3>Quản lý tài khoản</h3>
+    <div class="d-flex gap-2">
+        <input id="searchBox"
+               value="@Model.Search"
+               class="form-control form-control-sm"
+               placeholder="Tìm theo email, tên..." />
+
+        <button id="btnSearch" class="btn btn-sm btn-primary">
+            <i class="fas fa-search me-1"></i> Tìm
+        </button>
+
+        <button id="btnAdd" class="btn btn-sm btn-success">
+            <i class="fas fa-plus me-1"></i> Thêm
+        </button>
+    </div>
+</div>
+
+<table class="table table-striped table-hover align-middle">
+    <thead class="table-light">
+        <tr>
+            <th>ID</th>
+            <th>Email</th>
+            <th>Họ & Tên</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Ngày tạo</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody id="userTableBody">
+        @if (Model.Users.Any())
+        {
+            foreach (var u in Model.Users)
+            {
+                <tr>
+                    <td>@u.Id</td>
+                    <td>@u.Email</td>
+                    <td>@u.FullName</td>
+                    <td>@u.Role</td>
+                    <td>
+                        @if (u.Status == "active")
+                        {
+                            <span class="badge bg-success">Active</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">@u.Status</span>
+                        }
+                    </td>
+                    <td>@(u.CreatedAt?.ToString("dd/MM/yyyy") ?? "-")</td>
+                    <td>
+                        <button data-id="@u.Id"
+                                class="btn btn-sm btn-primary btn-edit">
+                            <i class="fas fa-edit me-1"></i> Sửa
+                        </button>
+
+                        <button data-id="@u.Id"
+                                class="btn btn-sm btn-danger btn-delete">
+                            <i class="fas fa-trash me-1"></i> Xóa
+                        </button>
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="7" class="text-center text-muted py-3">
+                    Không có tài khoản nào được tìm thấy.
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (Model.TotalPages > 1)
+{
+    <nav>
+        <ul class="pagination">
+            @for (int i = 1; i <= Model.TotalPages; i++)
+            {
+                <li class="page-item @(i == Model.Page ? "active" : "")">
+                    <a class="page-link" href="?search=@Model.Search&page=@i">@i</a>
+                </li>
+            }
+        </ul>
+    </nav>
+}
+
+<div id="modalContainer"></div>
+
+@section Scripts {
+    <script>
+        $(function () {
+            // ===== Search =====
+            $('#btnSearch').on('click', function () {
+                var q = $('#searchBox').val();
+                window.location = '?search=' + encodeURIComponent(q);
+            });
+
+            // ===== Add User =====
+            $('#btnAdd').on('click', function () {
+                $.get('/User/GetForm', function (html) {
+                    $('#modalContainer').html(html);
+                    $('#userFormModal').modal('show');
+                });
+            });
+
+            // ===== Edit User =====
+            $('.btn-edit').on('click', function () {
+                var id = $(this).data('id');
+                $.get('/User/GetForm?id=' + id, function (html) {
+                    $('#modalContainer').html(html);
+                    $('#userFormModal').modal('show');
+                });
+            });
+
+            // ===== Delete User =====
+            $('.btn-delete').on('click', function () {
+                if (!confirm('Bạn có chắc muốn xóa tài khoản này?')) return;
+
+                var id = $(this).data('id');
+                $.post('/User/Delete',
+                    {
+                        id: id,
+                        __RequestVerificationToken: $('input[name=__RequestVerificationToken]').val()
+                    },
+                    function (resp) {
+                        if (resp.success)
+                            location.reload();
+                        else
+                            alert(resp.message);
+                    });
+            });
+                    // ====== Tìm kiếm realtime ======
+        let typingTimer;
+        $('#searchBox').on('input', function () {
+            clearTimeout(typingTimer);
+            const q = $(this).val();
+
+            typingTimer = setTimeout(() => {
+                $.get('/User/SearchPartial', { search: q }, function (html) {
+                    $('#userTableBody').html(html);
+                });
+            }, 400); // 400ms debounce
+        });
+
+        });
+    </script>
+}
